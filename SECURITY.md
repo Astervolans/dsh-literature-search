@@ -2,14 +2,13 @@
 
 ## Supported versions
 
-The latest release on the `main` branch is supported. This plugin is developed
-against a moving DSH runtime, so fixes land on `main` rather than on back
-branches.
+Versions greater than `0.2.0` are supported, with no upper bound. This plugin
+is developed against a moving DSH runtime, so fixes land on `main` rather than
+on back branches.
 
 | Version | Supported |
 | ------- | --------- |
-| 0.2.x   | ✅        |
-| < 0.2   | ❌        |
+| > 0.2.0 | ✅        |
 
 ## Reporting a vulnerability
 

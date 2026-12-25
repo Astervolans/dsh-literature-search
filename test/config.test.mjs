@@ -27,6 +27,12 @@ try {
 
 const suite = createSuite('config');
 
+suite.test('DSH peer dependencies accept every version >0.2.0 with no upper bound', () => {
+	for (const name of ['@deepseek-ai/dsh-system-prompt', '@deepseek-ai/dsh-tools']) {
+		assert.equal(packageJson.peerDependencies[name], '>0.2.0', `${name} must declare >0.2.0 with no upper bound`);
+	}
+});
+
 if (parseYaml !== undefined) {
 	suite.test('cordis.patch.yml is valid YAML with the expected row', () => {
 		const patch = parseYaml(patchText);
