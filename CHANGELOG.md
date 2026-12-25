@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.2] — 2026-12-25
+
 ### Changed
 
 - **The DSH peer range is now open-ended.** `@deepseek-ai/dsh-system-prompt`
@@ -440,7 +442,8 @@ inside a DSH workspace and are folded into this version.
   reports HTTP 429 / anti-bot pages as explicit errors rather than silently
   returning empty results.
 
-[Unreleased]: https://github.com/Astervolans/dsh-literature-search/compare/v0.4.1...HEAD
+[Unreleased]: https://github.com/Astervolans/dsh-literature-search/compare/v0.4.2...HEAD
+[0.4.2]: https://github.com/Astervolans/dsh-literature-search/releases/tag/v0.4.2
 [0.4.1]: https://github.com/Astervolans/dsh-literature-search/releases/tag/v0.4.1
 [0.4.0]: https://github.com/Astervolans/dsh-literature-search/releases/tag/v0.4.0
 [0.3.3]: https://github.com/Astervolans/dsh-literature-search/releases/tag/v0.3.3
