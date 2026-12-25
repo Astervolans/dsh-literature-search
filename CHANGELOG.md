@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **The DSH peer range is now open-ended.** `@deepseek-ai/dsh-system-prompt`
+  and `@deepseek-ai/dsh-tools` declare `>0.2.0` instead of
+  `>=0.1.7-rc.1 <0.3.0`. Dropping the `<0.3.0` ceiling lets every newer DSH
+  release through the host's `evaluatePluginCompatibility()` pre-flight without
+  another plugin release; DSH 0.2.0 and older are outside the declared range.
+  `@deepseek-ai/cordis` and `@deepseek-ai/schemastery` keep their ranges.
+- **The supported-versions table in `SECURITY.md` follows the same rule**:
+  versions greater than `0.2.0` are supported, with no upper limit.
+
 ## [0.4.1] — 2026-10-07
 
 ### Added
